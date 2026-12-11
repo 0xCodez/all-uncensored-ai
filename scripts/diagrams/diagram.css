@@ -1,0 +1,60 @@
+/* Shared look for the README diagrams: Beyond Media tokens (beyond-media.ai). */
+@font-face { font-family: "Plus Jakarta Sans"; src: url("fonts/PlusJakartaSans-latin.woff2") format("woff2"); font-weight: 200 800; font-style: normal; }
+@font-face { font-family: "Space Grotesk"; src: url("fonts/SpaceGrotesk-latin.woff2") format("woff2"); font-weight: 300 700; font-style: normal; }
+@font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Italic-latin.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+
+:root {
+  --bg: #060B1C;
+  --ink: #EEF3FF;
+  --muted: #8E9BBE;
+  --faint: #1E2846;
+  --line: #34446F;
+  --accent: #5B95FF;
+  --chip: rgba(127, 182, 255, 0.08);
+  --chip-border: rgba(127, 182, 255, 0.28);
+  --glow: radial-gradient(800px 380px at 92% -12%, rgba(47, 107, 255, 0.30), transparent 62%),
+          radial-gradient(600px 300px at -5% 110%, rgba(127, 182, 255, 0.10), transparent 60%);
+}
+.light {
+  --bg: #F3F6FD;
+  --ink: #0B1530;
+  --muted: #66728F;
+  --faint: #D9E1F2;
+  --line: #AEBBDB;
+  --accent: #2F6BFF;
+  --chip: rgba(255, 255, 255, 0.85);
+  --chip-border: rgba(47, 107, 255, 0.28);
+  --glow: radial-gradient(800px 380px at 92% -12%, rgba(127, 182, 255, 0.38), transparent 62%),
+          radial-gradient(600px 300px at -5% 110%, rgba(127, 182, 255, 0.18), transparent 60%);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.canvas {
+  position: relative;
+  width: 1000px;
+  background: var(--glow), var(--bg);
+}
+
+.label {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+.detail {
+  margin-top: 4px;
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.detail b { font-weight: 600; color: var(--ink); white-space: nowrap; }
