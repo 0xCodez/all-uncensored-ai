@@ -11,7 +11,8 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-2F6BFF?style=flat-square"></a>
   <img alt="Computers: Windows, macOS, Linux" src="https://img.shields.io/badge/computer-Windows%20%7C%20macOS%20%7C%20Linux-2F6BFF?style=flat-square">
   <a href="PHONE.md"><img alt="Phones: iPhone and Android" src="https://img.shields.io/badge/phone-iPhone%20%7C%20Android-2F6BFF?style=flat-square"></a>
-  <a href="https://x.com/0xMovez"><img alt="Follow @0xMovez" src="https://img.shields.io/badge/Follow-%400xMovez-2F6BFF?style=flat-square&logo=x&logoColor=white"></a>
+  <a href="https://beyond-media.ai/uncensored-ai/"><img alt="Website: beyond-media.ai/uncensored-ai" src="https://img.shields.io/badge/website-beyond--media.ai%2Funcensored--ai-0B1530?style=flat-square"></a>
+  <a href="https://x.com/0xCodez"><img alt="Follow @0xCodez on X" src="https://img.shields.io/badge/Follow-%400xCodez-2F6BFF?style=flat-square&logo=x&logoColor=white"></a>
 </p>
 
 Cloud AIs refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Choosing a local uncensored model yourself means comparing over 100 models and their quants against your VRAM, and then Ollama's 4K default context (on cards under 24 GB) makes long chats forget how they started. uai does the choosing and the setup:
@@ -285,7 +286,8 @@ MIT. See [LICENSE](LICENSE).
 </p>
 
 <p align="center">
-  <a href="https://x.com/0xMovez"><img src="assets/avatar.jpg" alt="@0xMovez" width="64" height="64"></a><br>
-  Made by <a href="https://x.com/0xMovez">@0xMovez</a> · <a href="https://beyond-media.ai/">Beyond Media</a><br>
+  <a href="https://x.com/0xCodez"><img src="assets/avatar.jpg" alt="@0xCodez" width="96" height="96"></a><br>
+  Made by <a href="https://x.com/0xCodez">@0xCodez</a> · <a href="https://beyond-media.ai/">Beyond Media</a><br>
+  <a href="https://x.com/0xCodez"><img alt="Follow @0xCodez on X" src="https://img.shields.io/badge/Follow%20on%20X-%400xCodez-0B1530?style=for-the-badge&logo=x&logoColor=white"></a><br>
   <sub>Follow on X for updates to the model list.</sub>
 </p>

@@ -225,7 +225,7 @@ class InstallFlowTests(unittest.TestCase):
         self.assertIn("turn Wi-Fi off and ask it something: it still answers", out)
         self.assertIn("ollama run my-ai", out)
         self.assertIn("uai remove", out)
-        self.assertIn("Follow @0xMovez", out)
+        self.assertIn("Follow @0xCodez", out)
         self.assertIn(("create", "hf.co/test-org/bravo-4b-vision-uncensored-GGUF:Q4_K_M", 8192), calls)
 
     def test_interactive_choose_on_site(self):
