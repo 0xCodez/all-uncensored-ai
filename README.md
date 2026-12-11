@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="all-uncensored-ai: Your own AI, uncensored. A local chat answers freely while a pixel censor bar breaks off and drifts away. Local, free, offline." src="assets/hero.png" width="100%">
+  <img alt="all-uncensored-ai: three pixel-censored AI logos, each tagged Uncensored, above the all-uncensored-ai wordmark. Local, free, offline." src="assets/hero.png" width="100%">
 </p>
 
 <p align="center">

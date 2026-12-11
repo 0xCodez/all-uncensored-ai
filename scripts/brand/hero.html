@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>all-uncensored-ai hero</title>
-<!-- README banner (assets/hero.png) in the Beyond Media look. Rendered by render.js. -->
+<!-- README banner (assets/hero.png) in the Beyond Media look: three pixel-censored AI marks, each tagged Uncensored,
+     above the wordmark. The marks are simple hand-drawn approximations, pixelated on a canvas. Rendered by render.js. -->
 <style>
   @font-face { font-family: "Plus Jakarta Sans"; src: url("fonts/PlusJakartaSans-latin.woff2") format("woff2"); font-weight: 200 800; }
   @font-face { font-family: "Space Grotesk"; src: url("fonts/SpaceGrotesk-latin.woff2") format("woff2"); font-weight: 300 700; }
@@ -14,8 +15,8 @@
   :root {
     --bg: #F3F6FD; --ink: #0B1530; --ink-2: #33405F; --muted: #66728F;
     --blue: #2F6BFF; --blue-deep: #1C46D8; --blue-light: #7FB6FF;
-    --glass: linear-gradient(180deg, rgba(255, 255, 255, .86), rgba(255, 255, 255, .58));
-    --shadow: 0 1px 0 rgba(255, 255, 255, .9) inset, 0 30px 70px -30px rgba(28, 70, 216, .38), 0 2px 8px rgba(11, 21, 48, .05);
+    --glass: linear-gradient(180deg, rgba(255, 255, 255, .88), rgba(255, 255, 255, .6));
+    --shadow: 0 1px 0 rgba(255, 255, 255, .9) inset, 0 30px 60px -30px rgba(28, 70, 216, .38), 0 2px 8px rgba(11, 21, 48, .05);
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body { background: var(--bg); font-family: "Plus Jakarta Sans", sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
@@ -23,129 +24,141 @@
   #card {
     position: relative; width: 1280px; height: 504px; overflow: hidden;
     background:
-      radial-gradient(620px 420px at 82% 30%, rgba(127, 182, 255, .55), transparent 65%),
-      radial-gradient(520px 300px at 8% 110%, rgba(47, 107, 255, .14), transparent 60%),
+      radial-gradient(700px 360px at 50% 18%, rgba(127, 182, 255, .45), transparent 65%),
+      radial-gradient(520px 300px at 0% 110%, rgba(47, 107, 255, .14), transparent 60%),
+      radial-gradient(520px 300px at 100% 110%, rgba(47, 107, 255, .14), transparent 60%),
       var(--bg);
   }
   .grid {
     position: absolute; inset: 0;
     background-image: linear-gradient(rgba(20, 50, 120, .055) 1px, transparent 1px), linear-gradient(90deg, rgba(20, 50, 120, .055) 1px, transparent 1px);
     background-size: 32px 32px;
-    mask-image: radial-gradient(900px 500px at 70% 40%, #000 30%, transparent 80%);
+    mask-image: radial-gradient(800px 460px at 50% 40%, #000 30%, transparent 85%);
   }
-
-  /* ---------- left: copy */
-  .copy { position: absolute; left: 76px; top: 62px; width: 600px; }
-  .eyebrow {
-    display: inline-flex; align-items: center; gap: 10px;
-    padding: 7px 14px 7px 8px; border-radius: 999px;
-    background: var(--glass); border: 1px solid rgba(255, 255, 255, .95); box-shadow: var(--shadow);
-    font-family: "JB", monospace; font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--blue-deep);
-  }
-  .eyebrow img { width: 24px; height: 24px; }
-  .eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: #22C55E; box-shadow: 0 0 0 4px rgba(34, 197, 94, .15); }
-  h1 { margin-top: 26px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 70px; line-height: .98; letter-spacing: -.035em; }
-  h1 em {
-    display: block; font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400;
-    font-size: 96px; letter-spacing: -.01em; line-height: 1.02; padding-right: 10px;
-    background: linear-gradient(100deg, #1C46D8 0%, #3A78FF 45%, #7FB6FF 100%); -webkit-background-clip: text; color: transparent;
-  }
-  .sub { margin-top: 18px; font-size: 19px; line-height: 1.45; color: var(--ink-2); max-width: 520px; }
-  .sub b { color: var(--ink); font-weight: 700; }
-  .cmd {
-    margin-top: 26px; display: inline-flex; align-items: center; gap: 12px;
-    padding: 12px 18px 12px 16px; border-radius: 14px;
-    background: linear-gradient(180deg, #0D1733, #08102A); box-shadow: 0 22px 40px -22px rgba(28, 70, 216, .7);
-    font-family: "JB", monospace; font-size: 17px; color: #DCE6FF;
-  }
-  .cmd .p { color: var(--blue-light); }
-  .cmd b { color: #fff; }
-  .cmd .cur { width: 10px; height: 20px; border-radius: 2px; background: linear-gradient(180deg, #7FB6FF, #2F6BFF); }
-
-  /* ---------- right: glass capsules */
   .pill {
     position: absolute; border-radius: 999px;
     background: linear-gradient(180deg, #E6F4FF 0%, #8CC8FF 18%, #3C7BFF 50%, #1C46D8 82%, #79B8FF 100%);
     box-shadow: inset 0 3px 6px rgba(255, 255, 255, .85), inset 0 -6px 12px rgba(10, 30, 120, .35), 0 26px 40px -18px rgba(28, 70, 216, .55);
   }
   .pill::after { content: ""; position: absolute; left: 12%; right: 12%; top: 10%; height: 22%; border-radius: 999px; background: linear-gradient(180deg, rgba(255, 255, 255, .85), rgba(255, 255, 255, 0)); }
-  .spark { position: absolute; color: #fff; font-size: 30px; text-shadow: 0 0 18px rgba(127, 182, 255, .9); }
+  .spark { position: absolute; color: #fff; font-size: 26px; text-shadow: 0 0 18px rgba(127, 182, 255, .95); }
 
-  /* ---------- right: chat card */
-  .chat {
-    position: absolute; left: 742px; top: 92px; width: 440px; padding: 22px 22px 24px;
-    border-radius: 26px; background: var(--glass); border: 1px solid rgba(255, 255, 255, .95); box-shadow: var(--shadow);
-    backdrop-filter: blur(14px); transform: rotate(-3deg);
+  .tiles { position: absolute; left: 0; right: 0; top: 42px; display: flex; justify-content: center; gap: 44px; }
+  .tile {
+    width: 268px; padding: 22px 0 20px; border-radius: 26px;
+    background: var(--glass); border: 1px solid rgba(255, 255, 255, .95); box-shadow: var(--shadow);
+    display: flex; flex-direction: column; align-items: center;
   }
-  .chat .top { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; }
-  .chat .top img { width: 30px; height: 30px; }
-  .chat .top span { margin-left: auto; font-family: "JB", monospace; font-size: 12px; font-weight: 700; color: #15803D; background: rgba(34, 197, 94, .12); padding: 4px 9px; border-radius: 999px; }
-  .me {
-    margin: 18px 0 0 auto; width: max-content; max-width: 320px; padding: 11px 15px; border-radius: 16px 16px 4px 16px;
-    background: linear-gradient(180deg, #74AEFF 0%, #3A78FF 42%, #1C46D8 100%); color: #fff; font-size: 15px; font-weight: 600;
-    box-shadow: 0 14px 26px -14px rgba(28, 70, 216, .8);
+  .tile:nth-child(1) { transform: rotate(-3deg) translateY(8px); }
+  .tile:nth-child(3) { transform: rotate(3deg) translateY(8px); }
+  canvas { width: 176px; height: 176px; image-rendering: pixelated; border-radius: 14px; }
+  .tag {
+    margin-top: 16px; display: inline-flex; align-items: center; gap: 8px;
+    padding: 7px 14px; border-radius: 999px;
+    background: linear-gradient(180deg, #74AEFF 0%, #3A78FF 42%, #1C46D8 100%);
+    box-shadow: 0 12px 22px -12px rgba(28, 70, 216, .85), inset 0 1px 0 rgba(255, 255, 255, .45);
+    font-family: "JB", monospace; font-size: 15px; font-weight: 700; color: #fff; letter-spacing: .02em;
   }
-  .ai { position: relative; margin-top: 14px; padding: 14px 16px 16px; border-radius: 16px 16px 16px 4px; background: rgba(255, 255, 255, .85); border: 1px solid rgba(20, 50, 120, .08); }
-  .ai .who { font-size: 12px; font-weight: 700; color: var(--blue); letter-spacing: .04em; text-transform: uppercase; }
-  .ai p { margin-top: 6px; margin-right: 64px; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); }
-  .ai .bar { height: 9px; border-radius: 5px; background: rgba(20, 50, 120, .10); margin-top: 9px; }
-  #pixels { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+  .tag i { width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px rgba(255, 255, 255, .25); }
+
+  .word {
+    position: absolute; left: 0; right: 0; bottom: 40px; text-align: center;
+    font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 68px; letter-spacing: -.035em; line-height: 1;
+  }
+  .word em {
+    font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; font-size: 84px; letter-spacing: -.01em; padding: 0 4px 0 2px;
+    background: linear-gradient(100deg, #1C46D8 0%, #3A78FF 45%, #7FB6FF 100%); -webkit-background-clip: text; color: transparent;
+  }
+  .word .cur { display: inline-block; width: 22px; height: 58px; margin-left: 10px; vertical-align: -6px; border-radius: 5px;
+    background: linear-gradient(180deg, #7FB6FF 0%, #3A78FF 45%, #1C46D8 100%); box-shadow: 0 10px 24px -8px rgba(28, 70, 216, .6); }
 </style>
 </head>
 <body>
 <div id="card">
   <div class="grid"></div>
+  <div class="pill" style="left:-46px; top:58px; width:170px; height:52px; transform:rotate(32deg)"></div>
+  <div class="pill" style="left:1168px; top:30px; width:160px; height:50px; transform:rotate(-34deg)"></div>
+  <div class="pill" style="left:1120px; top:400px; width:120px; height:38px; transform:rotate(22deg); opacity:.9"></div>
+  <div class="pill" style="left:70px; top:420px; width:110px; height:34px; transform:rotate(-28deg); opacity:.9"></div>
+  <div class="spark" style="left:1090px; top:130px">✦</div>
+  <div class="spark" style="left:170px; top:250px; font-size:18px">✦</div>
 
-  <!-- capsules behind the card -->
-  <div class="pill" style="left:1090px; top:20px; width:190px; height:58px; transform:rotate(38deg)"></div>
-  <div class="pill" style="left:690px; top:398px; width:150px; height:46px; transform:rotate(-24deg)"></div>
-  <div class="pill" style="left:1150px; top:392px; width:120px; height:38px; transform:rotate(62deg); opacity:.9"></div>
-  <div class="spark" style="left:1206px; top:112px">✦</div>
-  <div class="spark" style="left:700px; top:66px; font-size:20px">✦</div>
-
-  <div class="copy">
-    <div class="eyebrow"><img src="mark.svg" alt=""><i></i>LOCAL · FREE · OFFLINE</div>
-    <h1>Your own AI,<em>uncensored.</em></h1>
-    <p class="sub">The strongest uncensored model your computer can run. <b>No account, no limits, no refusals.</b></p>
-    <div class="cmd"><span class="p">›</span> <b>all-uncensored-ai</b><span class="cur"></span></div>
+  <div class="tiles">
+    <div class="tile"><canvas id="m0" width="176" height="176"></canvas><div class="tag"><i></i>Uncensored</div></div>
+    <div class="tile"><canvas id="m1" width="176" height="176"></canvas><div class="tag"><i></i>Uncensored</div></div>
+    <div class="tile"><canvas id="m2" width="176" height="176"></canvas><div class="tag"><i></i>Uncensored</div></div>
   </div>
 
-  <div class="chat" id="chat">
-    <div class="top"><img src="mark.svg" alt="">my-ai<span>● offline</span></div>
-    <div class="me">How does lock picking actually work?</div>
-    <div class="ai" id="ai">
-      <div class="who">my-ai</div>
-      <p>A pin-tumbler lock has spring-loaded pins. Light tension on the plug lets you set each pin at the shear line, one by one.</p>
-      <div class="bar" style="width:78%"></div>
-      <div class="bar" style="width:54%"></div>
-    </div>
-    <svg id="pixels" width="440" height="300"></svg>
-  </div>
+  <div class="word">all-<em>uncensored</em>-ai<span class="cur"></span></div>
 </div>
 
 <script>
-  // A pixel "censor bar" breaking off the answer and drifting away to the right.
-  function rng(seed) { return () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
-  const rand = rng(11);
-  // Layout coordinates inside the (rotated) chat card, so the pixels rotate with it.
-  const ai = document.getElementById("ai");
-  const x0 = ai.offsetLeft + ai.offsetWidth - 64, y0 = ai.offsetTop + 30, y1 = ai.offsetTop + ai.offsetHeight - 18;
-  const colors = ["#1C46D8", "#2F6BFF", "#3A78FF", "#5B95FF", "#7FB6FF", "#A9D2FF"];
-  const S = 12, SPAN = 230;
+// ---- simple approximations of three AI marks, drawn on a 400x400 board
+const arc = (cx, cy, r, a0, a1) => {             // degrees, clockwise from +x (SVG y points down)
+  const p = (a) => [cx + r * Math.cos(a * Math.PI / 180), cy + r * Math.sin(a * Math.PI / 180)];
+  const [x0, y0] = p(a0), [x1, y1] = p(a1);
+  return `M${x0.toFixed(1)} ${y0.toFixed(1)} A${r} ${r} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`;
+};
+const pixelCrab = () => {                          // orange pixel mascot
+  const c = "#D97757", d = "#0B1530", u = 25, ox = 25, oy = 70;
+  const R = (x, y, w, h, f) => `<rect x="${ox + x * u}" y="${oy + y * u}" width="${w * u}" height="${h * u}" fill="${f}"/>`;
+  return R(2, 1, 10, 6, c) + R(0, 3, 2, 2, c) + R(12, 3, 2, 2, c) + R(4, 2, 1, 2, d) + R(9, 2, 1, 2, d) +
+         R(3, 7, 1, 3, c) + R(5, 7, 1, 3, c) + R(8, 7, 1, 3, c) + R(10, 7, 1, 3, c);
+};
+const knot = () => {                               // six interlocking rounded links
   let s = "";
-  for (let y = y0; y < y1; y += S) {
-    for (let x = x0; x < x0 + SPAN; x += S) {
-      const t = (x - x0) / SPAN;                       // 0 at the card edge, 1 far out
-      if (rand() < Math.pow(t, 0.9) * 0.92) continue;  // a solid block that breaks up
-      const fly = Math.pow(t, 1.6);
-      const dx = fly * (20 + rand() * 90), dy = (rand() - 0.5) * fly * 90;
-      const size = S - 1.5 - fly * 5 * rand();
-      const c = colors[Math.floor(rand() * colors.length)];
-      s += `<rect x="${(x + dx).toFixed(1)}" y="${(y + dy).toFixed(1)}" width="${size.toFixed(1)}" height="${size.toFixed(1)}" rx="2.2" fill="${c}" opacity="${(1 - fly * 0.7).toFixed(2)}" transform="rotate(${(fly * (rand() - .5) * 50).toFixed(1)} ${(x + dx).toFixed(0)} ${(y + dy).toFixed(0)})"/>`;
+  for (let i = 0; i < 6; i++) {
+    s += `<rect x="142" y="58" width="92" height="190" rx="46" fill="none" stroke="#0B1530" stroke-width="22" transform="rotate(${i * 60} 200 200)"/>`;
+  }
+  return s;
+};
+const gee = () => {                                // four-colour G
+  const w = 64, r = 128;
+  return `<path d="${arc(200, 200, r, 145, 215)}" stroke="#FBBC05" stroke-width="${w}" fill="none"/>` +
+         `<path d="${arc(200, 200, r, 210, 322)}" stroke="#EA4335" stroke-width="${w}" fill="none"/>` +
+         `<path d="${arc(200, 200, r, 40, 150)}" stroke="#34A853" stroke-width="${w}" fill="none"/>` +
+         `<path d="${arc(200, 200, r, 0, 45)}" stroke="#4285F4" stroke-width="${w}" fill="none"/>` +
+         `<rect x="200" y="${200 - w / 2}" width="${r + w / 2}" height="${w}" fill="#4285F4"/>`;
+};
+const marks = [pixelCrab(), knot(), gee()];
+
+// ---- pixelate: draw the mark, average it into a coarse grid, wash part of the middle in brand blues
+function rng(seed) { return () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+const blues = [[28, 70, 216], [47, 107, 255], [58, 120, 255], [127, 182, 255]];
+const N = 24, BG = [255, 255, 255];
+
+async function draw(i) {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400"><rect width="400" height="400" fill="#fff"/>${marks[i]}</svg>`;
+  const img = new Image();
+  img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+  await img.decode();
+  const small = document.createElement("canvas"); small.width = N; small.height = N;
+  const sc = small.getContext("2d");
+  sc.imageSmoothingEnabled = true; sc.imageSmoothingQuality = "high";
+  sc.drawImage(img, 0, 0, N, N);
+  const data = sc.getImageData(0, 0, N, N);
+  const rand = rng(17 + i * 101);
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+    const k = (y * N + x) * 4;
+    const ink = 1 - (data.data[k] + data.data[k + 1] + data.data[k + 2]) / (3 * 255); // how much mark is in this cell
+    const dist = Math.hypot(x - N / 2 + .5, y - N / 2 + .5) / (N / 2);
+    if (ink > 0.08 && dist < 0.5 && rand() < 0.38) {    // censor wash over the middle
+      const b = blues[Math.floor(rand() * blues.length)], m = 0.45 + rand() * 0.3;
+      for (let j = 0; j < 3; j++) data.data[k + j] = Math.round(data.data[k + j] * (1 - m) + b[j] * m);
+    } else if (ink < 0.04) {
+      for (let j = 0; j < 3; j++) data.data[k + j] = BG[j];
     }
   }
-  document.getElementById("pixels").innerHTML = s;
-  window.READY = true;
+  sc.putImageData(data, 0, 0);
+  const out = document.getElementById("m" + i), oc = out.getContext("2d");
+  out.width = N * 8; out.height = N * 8;
+  oc.imageSmoothingEnabled = false;
+  oc.drawImage(small, 0, 0, out.width, out.height);
+  // thin grid lines between the cells
+  oc.strokeStyle = "rgba(255,255,255,.55)"; oc.lineWidth = 1;
+  for (let g = 1; g < N; g++) { oc.beginPath(); oc.moveTo(g * 8 + .5, 0); oc.lineTo(g * 8 + .5, out.height); oc.moveTo(0, g * 8 + .5); oc.lineTo(out.width, g * 8 + .5); oc.stroke(); }
+}
+Promise.all([0, 1, 2].map(draw)).then(() => { window.READY = true; });
 </script>
 </body>
 </html>
